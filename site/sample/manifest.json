@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "algorithm": "SHA-256",
+  "files": [
+    {
+      "name": "observations.csv",
+      "bytes": 29,
+      "sha256": "231a2f559ed8efe90749999017e5f086788a58fbea19b056fc512d0c9a9e543f"
+    }
+  ]
+}

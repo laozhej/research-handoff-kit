@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Create and verify SHA-256 manifests for research inputs directly in your browser.">
+<title>Research Handoff Kit</title>
+<link rel="stylesheet" href="./style.css"><script type="module" src="./app.js"></script>
+</head>
+<body><main><header>
+<p class="eyebrow">Research handoff</p><h1>Start with the same files.</h1>
+<p>Make a small record of your analysis inputs. A collaborator can use it to check whether their files match before running the analysis.</p>
+<button id="sample" type="button">Try the sample</button>
+</header>
+<div class="panels">
+<section><h2>1. Select your files</h2><label for="files">Files to record or verify</label>
+<input id="files" type="file" multiple><p>Up to 100 files and 50 MiB total. Files are processed in your browser.</p>
+<button id="create" type="button">Download new manifest</button></section>
+<section><h2>2. Verify a handoff</h2><label for="manifest">Existing JSON manifest</label>
+<input id="manifest" type="file" accept=".json,application/json"><p>Choose the files you received in step 1, then select the manifest they should match.</p>
+<button id="verify" type="button">Verify selected files</button></section>
+</div>
+<p id="result" role="status"></p>
+<table id="results" hidden><thead><tr><th scope="col">Filename</th><th scope="col">Status</th></tr></thead><tbody id="rows"></tbody></table>
+<footer><label><input id="show-credit" type="checkbox" checked> Show template credit</label>
+<a id="credit" href="https://github.com/skdas20/research-handoff-kit">Built with research-handoff-kit by skdas20</a></footer>
+</main></body></html>

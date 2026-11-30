@@ -1,0 +1,8 @@
+# Research Handoff Kit
+
+> Browser-based SHA-256 manifest creator and verifier for small research and classroom datasets.
+
+- [Live tool](https://skdas20.github.io/research-handoff-kit/)
+- [MIT-licensed source](https://github.com/skdas20/research-handoff-kit)
+
+Select explicit files, download a JSON manifest, and verify the same filenames after transfer. The browser hashes files locally. Files and manifests are not uploaded. This is a small integrity check, not a full reproducibility or archival standard.
